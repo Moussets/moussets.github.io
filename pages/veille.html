@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Veille informationnelle de Louis Leveque sur les systèmes, réseaux et la cybersécurité.">
+        <meta name="description" content="Veille sur les systèmes de messagerie, les architectures événementielles, Kafka et ses alternatives.">
         <meta name="author" content="Louis Leveque">
         <title>Veille informationnelle | Louis Leveque</title>
         <link rel="icon" href="../favicon.ico">
@@ -23,65 +23,26 @@
             <div class="container">
                 <section class="page-hero surface-card">
                     <span class="section-tag">Veille informationnelle</span>
-                    <h1 class="section-title">Une veille structurée pour suivre l'évolution des systèmes, des réseaux et de la cybersécurité.</h1>
-                    <p class="page-lead">
-                        Dans le cadre du BTS SIO, la veille informationnelle permet de rester attentif aux évolutions
-                        techniques, aux bonnes pratiques et aux risques émergents. J'ai choisi une méthode simple,
-                        réaliste et adaptée à mon orientation SISR.
-                    </p>
+                    <h1 class="section-title">Systèmes de messagerie et architectures événementielles</h1>
+                    <p class="page-lead">Comment choisir une technologie de messagerie pour traiter une tâche en arrière-plan ou permettre à plusieurs services de réagir au même événement ?</p>
                 </section>
-
-                <section class="mini-grid">
-                    <article class="surface-card-soft content-card">
-                        <div class="icon-badge"><span class="fa fa-rss"></span></div>
-                        <h2>Dispositifs de veille mis en place</h2>
+                <section class="themes-grid" aria-label="Axes de veille">
+                    <article class="surface-card-soft theme-card">
+                        <h2>Kafka et la relecture des événements</h2>
+                        <p>Je m'intéresse à la conservation des événements, à leur relecture et aux effets du partitionnement sur l'ordre de traitement.</p>
+                        <a href="https://kafka.apache.org/documentation/">Documentation Apache Kafka</a>
+                    </article>
+                    <article class="surface-card-soft theme-card">
+                        <h2>Alternatives et cas d'usage</h2>
+                        <p>Je compare RabbitMQ pour le routage et les files de travail, ainsi que NATS JetStream pour les besoins de persistance et de relecture.</p>
                         <ul>
-                            <li>Agrégateur de flux RSS pour centraliser les sources techniques.</li>
-                            <li>Alertes ciblées sur des thèmes liés à la cybersécurité et à l'administration système.</li>
-                            <li>Classement des articles utiles dans des favoris thématiques.</li>
-                            <li>Suivi régulier de sources institutionnelles et spécialisées.</li>
+                            <li><a href="https://www.rabbitmq.com/docs">Documentation RabbitMQ</a></li>
+                            <li><a href="https://docs.nats.io/nats-concepts/jetstream">Documentation NATS JetStream</a></li>
                         </ul>
                     </article>
-
-                    <article class="surface-card-soft content-card">
-                        <div class="icon-badge"><span class="fa fa-bookmark"></span></div>
-                        <h2>Sources privilégiées</h2>
-                        <div class="source-list">
-                            <div class="surface-card-soft source-card">
-                                <h3>ANSSI et CERT-FR</h3>
-                                <p>Pour les alertes, les recommandations et les bulletins de sécurité utiles en contexte professionnel.</p>
-                            </div>
-                            <div class="surface-card-soft source-card">
-                                <h3>LeMagIT et blogs techniques</h3>
-                                <p>Pour suivre les tendances infrastructure, les retours d'expérience et les nouveaux outils.</p>
-                            </div>
-                            <div class="surface-card-soft source-card">
-                                <h3>Documentation éditeur</h3>
-                                <p>Pour vérifier les usages, comprendre les services et progresser avec des sources techniques fiables.</p>
-                            </div>
-                        </div>
-                    </article>
-                </section>
-
-                <section class="themes-grid">
                     <article class="surface-card-soft theme-card">
-                        <div class="icon-badge"><span class="fa fa-shield"></span></div>
-                        <h2>Thème 1 : cybersécurité des systèmes et réseaux</h2>
-                        <p>Je surveille ce thème parce qu'il est central en SISR : la protection des postes, des comptes, des services et des données est aujourd'hui indispensable dans toute organisation.</p>
-                        <p>Ce sujet m'intéresse particulièrement car il relie la technique, la prévention, la gestion des accès et la réaction face aux incidents.</p>
-                    </article>
-
-                    <article class="surface-card-soft theme-card">
-                        <div class="icon-badge"><span class="fa fa-server"></span></div>
-                        <h2>Thème 2 : administration système et services d'infrastructure</h2>
-                        <p>Je suis aussi les évolutions liées à Windows Server, Linux, Active Directory, aux sauvegardes et aux services réseau, car ces sujets correspondent directement à mon orientation professionnelle.</p>
-                        <p>Cette veille m'aide à mieux comprendre les environnements que je manipule en formation et ceux que je retrouverai en entreprise.</p>
-                    </article>
-
-                    <article class="surface-card-soft theme-card">
-                        <div class="icon-badge"><span class="fa fa-line-chart"></span></div>
-                        <h2>Objectif de cette veille</h2>
-                        <p>Le but est de construire progressivement une culture technique utile, d'apprendre à trier l'information pertinente et de relier l'actualité du secteur à mes apprentissages de BTS SIO.</p>
+                        <h2>Critères de comparaison</h2>
+                        <p>Je relève les garanties de livraison, le périmètre de l'ordre des messages, la gestion des doublons et les contraintes d'exploitation à partir des documentations et notes de version.</p>
                     </article>
                 </section>
             </div>
